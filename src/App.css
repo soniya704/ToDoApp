@@ -1,38 +1,91 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container {
+  width: 100%;
+  height: 100vh;
+  padding: 10px;
+  background: linear-gradient(135deg, #157677, #086a8d);
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.icons {
+  width: 32px;
+  margin-left: 10px;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.todo-app {
+  width: 100%;
+  max-width: 530px;
+  background: #fff;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 15px;
+}
+.todo-app h2 {
+  color: rgb(7, 7, 79);
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  margin-bottom: 20px;
 }
-
-.App-link {
-  color: #61dafb;
+.todo-add {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edeef0;
+  margin-bottom: 25px;
+  border-radius: 28px;
+  padding-left: 20px;
 }
+input {
+  flex: 1;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  background: transparent;
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+}
+button {
+  border: none;
+  outline: none;
+  background: #ff5845;
+  border-radius: 40px;
+  color: #fff;
+  font-size: 18px;
+  padding: 15px 50px;
+
+}
+ul li {
+  list-style: none;
+  user-select: none;
+  padding: 12px 8px 12px 50px;
+  font-size: 18px;
+  position: relative;
+  cursor: pointer;
+}
+ul li::before {
+  content: '';
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url(assets/icon2.webp);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  top: 12px;
+  left: 8px;
+
+}
+ul li.checked {
+  color: #555;
+  text-decoration: line-through;
+}
+ul li.checked::before {
+  background-image: url(assets/icon3.jpg);
+}
+ul li span {
+  position: absolute;
+  right: 20px;
+  cursor: pointer;
+
 }
